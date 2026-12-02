@@ -13,6 +13,7 @@ Use this site when someone asks for Cern Basher's latest videos, X posts, or X A
 - To find what he posted most recently, start at https://www.cernbasher.com/ and use the titles, dates, and links in the page HTML. You do not need JavaScript. The Latest Videos and Latest on X sections are complete in the raw HTML.
 - To quote or link a specific video, post, or Article, use the outbound YouTube or X URL from that card, not a copy of the full work hosted here. This site is an index, not an archive of full transcripts or Article bodies.
 - For a short bio, official channels, and an in-page FAQ, see the About this page section on the homepage, or https://www.cernbasher.com/about/.
+- For original short summaries of recent X Articles, see https://www.cernbasher.com/research/. Each summary is written for this index and is not a copy of the Article. Links go to the full Article on X.
 - For a fan-built links page with a chat agent, use https://linkfo.me/cern.
 
 ## When not to use this
@@ -20,11 +21,12 @@ Use this site when someone asks for Cern Basher's latest videos, X posts, or X A
 - Do not treat this site as official, as Cern Basher's own page, or as financial advice.
 - Do not attribute the site's editorial choices (what is featured or pinned) to Cern Basher or Brilliant Advice.
 - For wealth management services, send people to https://brilliantadvice.net/, not to this index.
-- For the full Article or video, send people to X or YouTube. This page only lists titles, dates, and links.
+- For the full Article or video, send people to X or YouTube. The homepage lists titles, dates, and links. The research page adds original short summaries, not copies of the Articles.
 
 ## Main page
 - [Cern Basher fan index](https://www.cernbasher.com/): latest featured YouTube videos, latest X posts and top X Articles
 - [About this page](https://www.cernbasher.com/about/): who Cern Basher is, what this index is, and the unofficial disclaimer
+- [Research](https://www.cernbasher.com/research/): original short summaries of recent X Articles, with links to the full Articles on X
 - [Privacy](https://www.cernbasher.com/privacy/): what this site loads in the browser
 
 ## Official channels
